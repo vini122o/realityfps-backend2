@@ -1,0 +1,15 @@
+{
+  "name": "realityfps-badge-backend",
+  "version": "1.0.0",
+  "description": "Backend minimo que rastreia quem esta online com o mod RealityFPS e valida licencas Premium",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
